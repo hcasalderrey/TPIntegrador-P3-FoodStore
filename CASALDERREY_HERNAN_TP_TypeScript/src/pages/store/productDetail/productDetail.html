@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Store - Detalle del Producto</title>
+  <link rel="stylesheet" href="../../../styles/shared.css">
+  <style>
+    .detail-layout {
+      display: flex;
+      gap: 2.5rem;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+    .detail-img {
+      width: 340px;
+      min-width: 260px;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      flex-shrink: 0;
+    }
+    .detail-img img { width: 100%; height: 280px; object-fit: cover; display: block; }
+    .detail-info { flex: 1; min-width: 260px; }
+    .detail-cat { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #e85d04; font-weight: 700; margin-bottom: 0.5rem; }
+    .detail-name { font-size: 1.8rem; font-weight: 700; margin-bottom: 0.75rem; }
+    .detail-price { font-size: 2rem; font-weight: 700; color: #e85d04; margin-bottom: 1rem; }
+    .detail-desc { color: #555; line-height: 1.6; margin-bottom: 1.25rem; }
+    .detail-stock { font-size: 0.9rem; color: #666; margin-bottom: 1.5rem; }
+    .qty-row { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem; }
+    .qty-btn {
+      width: 36px; height: 36px; border-radius: 8px; border: 1.5px solid #ddd;
+      background: #fff; font-size: 1.2rem; cursor: pointer; display: flex;
+      align-items: center; justify-content: center; transition: border-color 0.15s;
+    }
+    .qty-btn:hover { border-color: #e85d04; }
+    .qty-val { font-size: 1.1rem; font-weight: 700; min-width: 2rem; text-align: center; }
+    .btn-back { background: none; border: 1.5px solid #ddd; color: #555; padding: 0.55rem 1rem; border-radius: 8px; cursor: pointer; font-size: 0.9rem; margin-bottom: 1rem; }
+    .btn-back:hover { border-color: #e85d04; color: #e85d04; }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a class="navbar-brand" href="../../client/home/home.html">🍔 Food Store</a>
+    <ul class="navbar-nav">
+      <li><a href="../../client/home/home.html">Tienda</a></li>
+      <li><a href="../../client/orders/orders.html">Mis Pedidos</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:0.75rem;">
+      <a href="../cart/cart.html" class="btn-logout">🛒 <span id="cartCount">0</span></a>
+      <button id="logoutBtn" class="btn-logout">Cerrar sesión</button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <button class="btn-back" onclick="history.back()">← Volver</button>
+
+    <div id="content">
+      <div class="empty-state"><span>⏳</span>Cargando...</div>
+    </div>
+  </div>
+
+  <script type="module" src="./productDetail.ts"></script>
+</body>
+</html>

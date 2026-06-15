@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Store - Categorías</title>
+  <link rel="stylesheet" href="../../../styles/shared.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="navbar-brand" href="../home/home.html">🍔 Food Store</a>
+    <ul class="navbar-nav">
+      <li><a href="../home/home.html">Dashboard</a></li>
+      <li><a href="./categories.html" class="active">Categorías</a></li>
+      <li><a href="../products/products.html">Productos</a></li>
+      <li><a href="../orders/orders.html">Pedidos</a></li>
+    </ul>
+    <button id="logoutBtn" class="btn-logout">Cerrar sesión</button>
+  </nav>
+
+  <div class="container">
+    <h1 class="page-title">Gestión de Categorías</h1>
+
+    <div class="card">
+      <div class="toolbar">
+        <input type="text" id="searchInput" class="search-input" placeholder="🔍 Buscar categoría...">
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Nombre</th>
+              <th>Descripción</th>
+              <th>Cantidad de Productos</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody">
+            <tr>
+              <td colspan="4" class="empty-state"><span>⏳</span>Cargando...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./categories.ts"></script>
+</body>
+</html>

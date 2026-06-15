@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Store - Panel Admin</title>
+  <link rel="stylesheet" href="../../../styles/shared.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="navbar-brand" href="./home.html">🍔 Food Store</a>
+    <ul class="navbar-nav">
+      <li><a href="./home.html" class="active">Dashboard</a></li>
+      <li><a href="../categories/categories.html">Categorías</a></li>
+      <li><a href="../products/products.html">Productos</a></li>
+      <li><a href="../orders/orders.html">Pedidos</a></li>
+    </ul>
+    <button id="logoutBtn" class="btn-logout">Cerrar sesión</button>
+  </nav>
+
+  <div class="container">
+    <h1 class="page-title">Panel de Administración</h1>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon">📦</div>
+        <div class="stat-info">
+          <h3 id="totalProductos">-</h3>
+          <p>Productos activos</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🗂️</div>
+        <div class="stat-info">
+          <h3 id="totalCategorias">-</h3>
+          <p>Categorías</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🛒</div>
+        <div class="stat-info">
+          <h3 id="totalPedidos">-</h3>
+          <p>Pedidos totales</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">⏳</div>
+        <div class="stat-info">
+          <h3 id="pedidosPendientes">-</h3>
+          <p>Pedidos pendientes</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-bottom:1rem;font-size:1.1rem;color:#444;">Accesos rápidos</h2>
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+        <a href="../categories/categories.html" class="btn btn-primary">🗂️ Gestionar Categorías</a>
+        <a href="../products/products.html" class="btn btn-primary">📦 Gestionar Productos</a>
+        <a href="../orders/orders.html" class="btn btn-primary">🛒 Ver Pedidos</a>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./home.ts"></script>
+</body>
+</html>

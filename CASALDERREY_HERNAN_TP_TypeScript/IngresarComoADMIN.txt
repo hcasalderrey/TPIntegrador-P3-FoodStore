@@ -1,0 +1,9 @@
+Como al sacar el selector de rol, no se puede ingresar como Admin, lo cargo manualmente, pero se puede hacer dentro del programa
+
+Abrís DevTools (F12) → Console y pegás esto:
+
+const users = JSON.parse(localStorage.getItem("users") || "[]");
+users.push({ email: "admin@test.com", password: "1234", role: "admin", loggedIn: false });
+localStorage.setItem("users", JSON.stringify(users));
+
+Después entrás al login con admin@test.com / 1234 y te manda al home del admin.

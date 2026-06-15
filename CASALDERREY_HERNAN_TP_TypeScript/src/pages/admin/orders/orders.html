@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Store - Pedidos</title>
+  <link rel="stylesheet" href="../../../styles/shared.css">
+  <style>
+    .detail-row { display: none; background: #fffbf7 !important; }
+    .detail-row td { padding: 0.5rem 1rem 1rem; }
+    .detail-row.show { display: table-row; }
+    .detalle-list { list-style: none; margin-top: 0.5rem; }
+    .detalle-list li { padding: 0.25rem 0; border-bottom: 1px solid #eee; font-size: 0.88rem; color: #444; }
+    tr.clickable { cursor: pointer; }
+    tr.clickable:hover td { background: #fff3e8; }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a class="navbar-brand" href="../home/home.html">🍔 Food Store</a>
+    <ul class="navbar-nav">
+      <li><a href="../home/home.html">Dashboard</a></li>
+      <li><a href="../categories/categories.html">Categorías</a></li>
+      <li><a href="../products/products.html">Productos</a></li>
+      <li><a href="./orders.html" class="active">Pedidos</a></li>
+    </ul>
+    <button id="logoutBtn" class="btn-logout">Cerrar sesión</button>
+  </nav>
+
+  <div class="container">
+    <h1 class="page-title">Gestión de Pedidos</h1>
+
+    <div class="card">
+      <div class="toolbar">
+        <input type="text" id="searchInput" class="search-input" placeholder="🔍 Buscar por usuario...">
+        <select id="filterEstado" class="filter-select">
+          <option value="">Todos los estados</option>
+          <option value="PENDIENTE">Pendiente</option>
+          <option value="CONFIRMADO">Confirmado</option>
+          <option value="EN_PREPARACION">En preparación</option>
+          <option value="TERMINADO">Terminado</option>
+          <option value="ENTREGADO">Entregado</option>
+          <option value="CANCELADO">Cancelado</option>
+        </select>
+      </div>
+
+      <p style="font-size:0.82rem;color:#888;margin-bottom:0.75rem;">
+        💡 Hacé clic en un pedido para ver el detalle.
+      </p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Fecha</th>
+              <th>Usuario</th>
+              <th>Estado</th>
+              <th>Forma de Pago</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody">
+            <tr>
+              <td colspan="6" class="empty-state"><span>⏳</span>Cargando...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./orders.ts"></script>
+</body>
+</html>

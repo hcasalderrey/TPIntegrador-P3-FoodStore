@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Store - Mis Pedidos</title>
+  <link rel="stylesheet" href="../../../styles/shared.css">
+  <style>
+    .order-card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 1.25rem 1.5rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+      margin-bottom: 1rem;
+      cursor: pointer;
+      transition: box-shadow 0.15s;
+    }
+    .order-card:hover { box-shadow: 0 4px 18px rgba(0,0,0,0.12); }
+    .order-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .order-id { font-size: 0.85rem; color: #888; }
+    .order-date { font-size: 0.9rem; color: #555; }
+    .order-total { font-size: 1.1rem; font-weight: 700; color: #e85d04; }
+    .order-detail {
+      display: none;
+      margin-top: 1rem;
+      padding-top: 1rem;
+      border-top: 1px solid #eee;
+    }
+    .order-detail.show { display: block; }
+    .detail-item {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      color: #555;
+      padding: 0.25rem 0;
+      border-bottom: 1px dashed #eee;
+    }
+    .filter-bar {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .filter-bar button {
+      padding: 0.4rem 1rem;
+      border-radius: 999px;
+      border: 1.5px solid #ddd;
+      background: #fff;
+      font-size: 0.85rem;
+      cursor: pointer;
+      font-weight: 500;
+      transition: border-color 0.15s, background 0.15s, color 0.15s;
+    }
+    .filter-bar button.active,
+    .filter-bar button:hover {
+      border-color: #e85d04;
+      background: #e85d04;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a class="navbar-brand" href="../home/home.html">🍔 Food Store</a>
+    <ul class="navbar-nav">
+      <li><a href="../home/home.html">Tienda</a></li>
+      <li><a href="./orders.html" class="active">Mis Pedidos</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:0.75rem;">
+      <a href="../../store/cart/cart.html" class="btn-logout">🛒 <span id="cartCount">0</span></a>
+      <button id="logoutBtn" class="btn-logout">Cerrar sesión</button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1 class="page-title">Mis Pedidos</h1>
+
+    <div class="filter-bar" id="filterBar">
+      <button data-estado="" class="active">Todos</button>
+      <button data-estado="PENDIENTE">Pendiente</button>
+      <button data-estado="CONFIRMADO">Confirmado</button>
+      <button data-estado="EN_PREPARACION">En preparación</button>
+      <button data-estado="ENTREGADO">Entregado</button>
+      <button data-estado="CANCELADO">Cancelado</button>
+    </div>
+
+    <div id="ordersContainer">
+      <div class="empty-state"><span>⏳</span>Cargando...</div>
+    </div>
+  </div>
+
+  <script type="module" src="./orders.ts"></script>
+</body>
+</html>

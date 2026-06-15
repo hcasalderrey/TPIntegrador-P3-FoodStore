@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Store - Iniciar Sesion</title>
+  <link rel="stylesheet" href="./login.css">
+</head>
+<body>
+  <div class="login-wrapper">
+    <div class="login-card">
+      <div class="login-logo">
+        <span class="logo-icon">🍔</span>
+        <h1>Food Store</h1>
+      </div>
+      <p class="login-subtitle">Iniciá sesión para continuar</p>
+      <form id="form" novalidate>
+        <div class="form-group">
+          <label for="email">Correo electronico</label>
+          <input type="email" id="email" name="email" autocomplete="off" placeholder="usuario@correo.com" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Contrasena</label>
+          <input type="password" id="password" name="password" autocomplete="off" placeholder="••••••••" required>
+        </div>
+        <p id="error-msg" class="error-msg hidden">Mail o contrasena incorrectos.</p>
+        <button type="submit" class="btn-login">Ingresar</button>
+      </form>
+    </div>
+  </div>
+  <script type="module" src="./login.ts"></script>
+</body>
+</html>
