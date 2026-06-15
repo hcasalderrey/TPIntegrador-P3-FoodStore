@@ -8,7 +8,7 @@
 
 ## Video Demostración
 
- **https://youtu.be/3s1YXyj8REo**
+ ** https://youtu.be/3s1YXyj8REo **
 
 > Grabación de 10 a 15 minutos mostrando el flujo completo del sistema (cliente + administrador).
 
@@ -16,7 +16,7 @@
 
 ## Documentación PDF
 
- **[REEMPLAZAR CON EL LINK AL PDF / o subir el PDF a la raíz del repo]**
+ ** https://github.com/hcasalderrey/TPIntegrador-P3-FoodStore/blob/main/TPI-P3-Hernan%20Casalderrey.pdf **
 
 ---
 

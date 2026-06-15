@@ -113,4 +113,4 @@ No hay carga inicial automática. Crear los datos desde el menú de consola en e
 ## Entrega
 
 - **Video demostrativo:** [https://youtu.be/3s1YXyj8REo]
-- **Informe PDF:** [link aquí]
+- **Informe PDF:** [https://github.com/hcasalderrey/TPIntegrador-P3-FoodStore/blob/main/TPI-P3-Hernan%20Casalderrey.pdf]
